@@ -27,3 +27,6 @@ Mobile running companion using smartphone sensors and adaptive haptic feedback.
 
 **🧠 Memory QA Network**  
 PyTorch model exploring multi-hop reasoning and neural question answering.
+
+**🍽️ BiteLog**
+AI-powered food journal with AWS backend
